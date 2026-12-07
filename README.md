@@ -1,5 +1,7 @@
 # Seismic Coefficient Calculator
 
+**Live app:** https://seismic-coefficient-calculator.streamlit.app/
+
 A small web app that calculates a building's seismic coefficient (C) from a few basic inputs, following the method in Iran's seismic design code (Standard No. 2800).
 
 Built with Python and Streamlit as a course project (2021), together with Mehdi Akbari.
