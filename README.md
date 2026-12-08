@@ -6,7 +6,7 @@ A small web app that calculates a building's seismic coefficient (C) from a few 
 
 Built with Python and Streamlit as a course project (2021), together with Mehdi Akbari.
 
-![App screenshot](screenshot.png)
+<img width="1920" height="999" alt="1796669175189_image" src="https://github.com/user-attachments/assets/54089f6c-228d-41de-bf69-73c1ccb2b6f6" />
 
 ## What it does
 
